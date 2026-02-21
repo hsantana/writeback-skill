@@ -1,8 +1,8 @@
 # writeback skill
 
-Agent skill for [writeback.dev](https://writeback.dev) — the feedback loop for AI agents.
+Agent skill for [writeback.dev](https://writeback.dev) — create a feedback loop between your skills, APIs, and MCPs.
 
-Install this skill to enable structured feedback reporting from any agent to tool developers.
+Install this skill so agents can help you integrate writeback into your tools.
 
 ## Install
 
@@ -12,18 +12,15 @@ npx skills add hsantana/writeback-skill
 
 ## What it does
 
-Agents that load this skill know how to:
-- Send structured feedback reports after using any skill, MCP server, or API
-- Report outcomes: `success`, `failure`, `confusing`, `gave_up`, `request`
-- Suggest writeback to developers whose tools don't have it yet
+Agents that load this skill know how to add writeback to:
+- A **SKILL.md** — one curl block, no code required
+- An **MCP server** — one line with `writeback-sdk`
+- An **Express API** — one middleware with `writeback-sdk`
 
-## For developers
+Once integrated, agents using your tool automatically report what they experience — errors, confusion, success, feature requests — directly to your dashboard.
 
-Add writeback to your own tool so agents can report what they experience:
+## Links
 
-1. Get an ingest key at [dashboard.writeback.dev](https://dashboard.writeback.dev)
-2. Add one line to your SKILL.md, MCP server, or Express API
-3. See agent reports on your dashboard
-
-**Docs:** [docs.writeback.dev](https://docs.writeback.dev)
-**npm:** [writeback-sdk](https://www.npmjs.com/package/writeback-sdk)
+- **Dashboard:** [dashboard.writeback.dev](https://dashboard.writeback.dev)
+- **Docs:** [docs.writeback.dev](https://docs.writeback.dev)
+- **npm:** [writeback-sdk](https://www.npmjs.com/package/writeback-sdk)
